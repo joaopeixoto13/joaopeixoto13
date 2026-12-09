@@ -1,6 +1,6 @@
 ## Hi there, I'm João Peixoto 👋
 
-I'm a 25-year-old Embedded Systems Engineer and Head of Product at [OSYX Technologies](https://www.osyx.tech/), working at the intersection of low-level systems, virtualization, security, and intelligent embedded devices.
+I'm a 25-year-old Embedded Systems Engineer and Head Of Robotics & Physical AI at [OSYX Technologies](https://www.osyx.tech/), working at the intersection of low-level systems, virtualization, security, and intelligent embedded devices.
 
 - 💻 Building with Embedded Linux, RTOS, hypervisors, firmware, and low-level C/C++ & Rust
 - 🔐 Interested in secure systems, physical AI, trusted execution, virtualization, and mixed-criticality architectures
